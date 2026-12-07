@@ -1,5 +1,10 @@
 # Release Notes for craft-flickr-gallery
 
+## 1.1.7 - 2026-12-07
+
+### Fixed
+- Use Guzzle client for asset import instead of native file_get_contents, to conform with Flickr CDN requirements
+
 ## 1.1.6 - 2025-12-08
 
 ### Changed
