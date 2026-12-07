@@ -30,7 +30,15 @@ class AssetsService extends Component {
         if (!$folderId) $folderId = $this->getImportLocationFolderId();
 
         $tempPath = Craft::$app->getPath()->getTempPath() . '/' . $filename;
-        file_put_contents($tempPath, file_get_contents($imageUrl));
+
+        try {
+            // Flickr's CDN returns 403 Forbidden for requests without a User-Agent
+            // header, so download via Guzzle instead of file_get_contents()
+            Craft::createGuzzleClient()->request('GET', $imageUrl, ['sink' => $tempPath]);
+        } catch (\Throwable $e) {
+            Plugin::error("Failed to download Flickr image $imageUrl: " . $e->getMessage());
+            throw new \Exception("Failed to download Flickr image", 500, $e);
+        }
 
         $asset = new Asset([
             'title' => $metadata['title'] ?? null,
