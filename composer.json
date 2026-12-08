@@ -3,7 +3,7 @@
     "description": "Import photos directly from your Flickr account",
     "type": "craft-plugin",
     "license": "mit",
-    "version": "2.0",
+    "version": "2.0.1",
     "keywords": [
       "craft",
       "cms",
