@@ -119,8 +119,6 @@ class ImportFlickrPhotos extends BaseJob {
                         $this->importSize = 'original';
                     }
     
-                    $ext = pathinfo($importUrl, PATHINFO_EXTENSION);
-                    $filename = $photo->title . "." . $ext;
     
                     $newAsset = $as->saveFlickrImageAsAsset($photo->id, $importUrl, null, $importFolder, [
                         'album' => $this->albumName,

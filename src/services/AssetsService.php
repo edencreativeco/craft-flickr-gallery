@@ -26,7 +26,13 @@ class AssetsService extends Component {
      */
     public function saveFlickrImageAsAsset(int $photoId, string $imageUrl, ?string $filename = null, ?int $folderId = null, array $flickrParams = [], array $metadata = []): Asset {
 
-        if (!$filename) $filename = basename($imageUrl);
+        if (!$filename) {
+            $path = parse_url($imageUrl, PHP_URL_PATH);
+            if (!is_string($path) || $path === '') {
+                throw new \InvalidArgumentException('Cannot determine a filename from the Flickr image URL');
+            }
+            $filename = basename($path);
+        }
         if (!$folderId) $folderId = $this->getImportLocationFolderId();
 
         $tempPath = Craft::$app->getPath()->getTempPath() . '/' . $filename;
