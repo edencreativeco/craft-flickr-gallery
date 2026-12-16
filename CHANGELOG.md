@@ -1,6 +1,6 @@
 # Release Notes for craft-flickr-gallery
 
-## Unreleased
+## 1.1.8 - 2026-12-16
 
 ### Fixed
 
