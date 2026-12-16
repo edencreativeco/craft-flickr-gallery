@@ -1,5 +1,11 @@
 # Release Notes for craft-flickr-gallery
 
+## 2.0.2 - 2026-12-16
+
+### Fixed
+
+- Strip URL query strings from imported asset filenames while preserving them for downloads
+
 ## 2.0.1 - 2026-12-07
 
 ### Fixed
@@ -12,6 +18,12 @@
 
 - Added version support for Craft 5
 - Added refresh button to force a cache reset and reload of Flickr content
+
+## 1.1.8 - 2026-12-16
+
+### Fixed
+
+- Strip URL query strings from imported asset filenames while preserving them for downloads
 
 ## 1.1.7 - 2026-12-07
 
