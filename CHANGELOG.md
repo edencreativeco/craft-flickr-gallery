@@ -1,5 +1,11 @@
 # Release Notes for craft-flickr-gallery
 
+## Unreleased
+
+### Fixed
+
+- Strip URL query strings from imported asset filenames while preserving them for downloads
+
 ## 1.1.7 - 2026-12-07
 
 ### Fixed
