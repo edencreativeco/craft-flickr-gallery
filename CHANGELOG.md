@@ -1,5 +1,11 @@
 # Release Notes for craft-flickr-gallery
 
+## 2.0.3 - 2026-12-16
+
+### Fixed
+
+- Fixed `Cannot read properties of null (reading '0')` error when importing photos into an asset field whose selector modal has no `$triggerElement` set
+
 ## 2.0.2 - 2026-12-16
 
 ### Fixed
