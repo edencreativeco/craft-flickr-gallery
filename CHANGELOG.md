@@ -1,5 +1,12 @@
 # Release Notes for craft-flickr-gallery
 
+## 1.1.9 - 2026-12-17
+
+### Fixed
+
+- Fixed a console error when the Craft 4 asset picker has no explicit trigger element.
+- Imported assets now use the field's configured thumbnail size.
+
 ## 1.1.8 - 2026-12-16
 
 ### Fixed
